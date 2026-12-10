@@ -4,7 +4,7 @@ I'm one of the founding iOS engineers at Atlas Humankind, a consumer wearable, w
 
 Most of my work lives in private company repositories; that's what the contribution graph is counting. Public here:
 
-- [**Stih**](https://github.com/lostinstaches/Stih): learn poems by heart. A few come back each day with key words missing; spaced repetition decides when. Designed and shipped solo. SwiftUI, TCA, Swift Testing.
+- [**Stih**](https://github.com/lostinstaches/Stih): learn poems by heart. One comes back each day with key words missing; spaced repetition decides when. Designed and shipped solo. SwiftUI, TCA, Swift Testing.
 - [**lottie-ios #1723**](https://github.com/airbnb/lottie-ios/pull/1723): text providers for Lottie's Core Animation engine, so localized and dynamic text works on both renderers.
 - [**big-asimov**](https://github.com/lostinstaches/big-asimov): my MSc thesis at Politecnico di Milano. A modular system for evaluating image generators that make pictures of a real person.
 
